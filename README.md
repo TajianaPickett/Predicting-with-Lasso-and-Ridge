@@ -41,20 +41,6 @@ identical.
 - **Takeaway:** Regularization reduces overfitting, but it can't fix a model
   whose form doesn't match the data.
 
-## Methods
-
-- Price outliers removed with the IQR rule
-- 80/20 train/test split and 5-fold cross-validation
-- Ridge and Lasso tuned with GridSearchCV
-- Tree models tuned with RandomizedSearchCV
-- Evaluated with RMSE, MAE, and R²
-
-## How to run
-
-1. Open a notebook in Google Colab.
-2. Upload its dataset to the Files panel.
-3. Run all cells. The tuning cells can be slow.
-
 ## Author
 
 Tajiana Pickett
